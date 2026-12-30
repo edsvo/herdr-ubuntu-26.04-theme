@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editor
+.DS_Store
+*.swp
+*.tmp
+
+# Local Herdr output
+herdr-shot.png

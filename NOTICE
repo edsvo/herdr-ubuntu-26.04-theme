@@ -1,0 +1,31 @@
+Ubuntu 26.04 Ptyxis palette for Herdr
+Copyright (C) 2026 Ed Svoboda
+
+License summary
+---------------
+
+Except for the third-party file described in the following section, this
+project is licensed under the MIT License. See the LICENSE file.
+
+Third-party file: reference/Ubuntu.palette
+------------------------------------------
+
+The reference/Ubuntu.palette file is extracted unchanged from the Ubuntu ptyxis
+package (50.1-1ubuntu2, Ubuntu 26.04 Resolute Raccoon). That package bundles the
+palette at /org/gnome/Ptyxis/palettes/Ubuntu.palette.
+
+Upstream Ptyxis:
+  https://gitlab.gnome.org/chergert/ptyxis
+  Copyright (C) 2017-2024 Christian Hergert
+  License: GPL-3.0-or-later
+
+Ubuntu 26.04 palette changes:
+  Canonical Ltd. and Ubuntu ptyxis package maintainers
+  https://launchpad.net/ubuntu/+source/ptyxis
+  Changelog notes: UseSystemAccent, a light variant, and a contrast change for
+  the dark variant.
+
+The reference/Ubuntu.palette file remains under GPL-3.0-or-later and is not
+covered by the MIT License. The reference/LICENSE file contains a copy of
+the GPL-3.0 license text. The palette color values are also present in the
+Herdr theme files, which are distributed under the MIT License.

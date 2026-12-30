@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-label="Ubuntu 26.04  /  Ptyxis Dark Herdr theme preview">
+<rect x="0" y="0" width="1200" height="570" rx="0" fill="#1C0515" stroke="none" stroke-width="1"/>
+<rect x="28" y="28" width="1144" height="514" rx="16" fill="#300A24" stroke="#ffffff1f" stroke-width="1"/>
+<text x="60" y="78" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="24" font-weight="600" text-anchor="start">Ubuntu 26.04  /  Ptyxis Dark</text>
+<text x="1140" y="78" fill="#CDB8C6" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="14" font-weight="500" text-anchor="end">Herdr theme</text>
+<rect x="60" y="98" width="1080" height="1" rx="0" fill="#ffffff1f" stroke="none" stroke-width="1"/>
+<text x="60" y="138" fill="#CDB8C6" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="600" text-anchor="start">ANSI</text>
+<rect x="60.0" y="154" width="54" height="54" rx="8" fill="#1B1B1B" stroke="#ffffff1f" stroke-width="1"/>
+<text x="87.0" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">0</text>
+<rect x="126.5" y="154" width="54" height="54" rx="8" fill="#CC1A12" stroke="#ffffff1f" stroke-width="1"/>
+<text x="153.5" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">1</text>
+<rect x="193.0" y="154" width="54" height="54" rx="8" fill="#4E9A06" stroke="#ffffff1f" stroke-width="1"/>
+<text x="220.0" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">2</text>
+<rect x="259.5" y="154" width="54" height="54" rx="8" fill="#C4A000" stroke="#ffffff1f" stroke-width="1"/>
+<text x="286.5" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">3</text>
+<rect x="326.0" y="154" width="54" height="54" rx="8" fill="#3667A6" stroke="#ffffff1f" stroke-width="1"/>
+<text x="353.0" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">4</text>
+<rect x="392.5" y="154" width="54" height="54" rx="8" fill="#7F5985" stroke="#ffffff1f" stroke-width="1"/>
+<text x="419.5" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">5</text>
+<rect x="459.0" y="154" width="54" height="54" rx="8" fill="#06989A" stroke="#ffffff1f" stroke-width="1"/>
+<text x="486.0" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">6</text>
+<rect x="525.5" y="154" width="54" height="54" rx="8" fill="#D5D5D5" stroke="#ffffff1f" stroke-width="1"/>
+<text x="552.5" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">7</text>
+<rect x="592.0" y="154" width="54" height="54" rx="8" fill="#838383" stroke="#ffffff1f" stroke-width="1"/>
+<text x="619.0" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">8</text>
+<rect x="658.5" y="154" width="54" height="54" rx="8" fill="#F93632" stroke="#ffffff1f" stroke-width="1"/>
+<text x="685.5" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">9</text>
+<rect x="725.0" y="154" width="54" height="54" rx="8" fill="#8AE234" stroke="#ffffff1f" stroke-width="1"/>
+<text x="752.0" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">10</text>
+<rect x="791.5" y="154" width="54" height="54" rx="8" fill="#FCE94F" stroke="#ffffff1f" stroke-width="1"/>
+<text x="818.5" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">11</text>
+<rect x="858.0" y="154" width="54" height="54" rx="8" fill="#729FCF" stroke="#ffffff1f" stroke-width="1"/>
+<text x="885.0" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">12</text>
+<rect x="924.5" y="154" width="54" height="54" rx="8" fill="#AD7FA8" stroke="#ffffff1f" stroke-width="1"/>
+<text x="951.5" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">13</text>
+<rect x="991.0" y="154" width="54" height="54" rx="8" fill="#34E2E2" stroke="#ffffff1f" stroke-width="1"/>
+<text x="1018.0" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">14</text>
+<rect x="1057.5" y="154" width="54" height="54" rx="8" fill="#EEEEEC" stroke="#ffffff1f" stroke-width="1"/>
+<text x="1084.5" y="231" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="11" text-anchor="middle">15</text>
+<text x="60" y="276" fill="#CDB8C6" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="600" text-anchor="start">Interface tokens</text>
+<rect x="60" y="294" width="156" height="36" rx="8" fill="#300A24" stroke="#ffffff1f" stroke-width="1"/>
+<text x="60" y="349" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">background</text>
+<text x="216" y="349" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#300A24</text>
+<rect x="238" y="294" width="156" height="36" rx="8" fill="#300A24" stroke="#ffffff1f" stroke-width="1"/>
+<text x="238" y="349" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">surface</text>
+<text x="394" y="349" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#300A24</text>
+<rect x="416" y="294" width="156" height="36" rx="8" fill="#1C0515" stroke="#ffffff1f" stroke-width="1"/>
+<text x="416" y="349" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">chrome</text>
+<text x="572" y="349" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#1C0515</text>
+<rect x="594" y="294" width="156" height="36" rx="8" fill="#3F102F" stroke="#ffffff1f" stroke-width="1"/>
+<text x="594" y="349" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">popover</text>
+<text x="750" y="349" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#3F102F</text>
+<rect x="772" y="294" width="156" height="36" rx="8" fill="#481334" stroke="#ffffff1f" stroke-width="1"/>
+<text x="772" y="349" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">raised</text>
+<text x="928" y="349" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#481334</text>
+<rect x="950" y="294" width="156" height="36" rx="8" fill="#E95420" stroke="#ffffff1f" stroke-width="1"/>
+<text x="950" y="349" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">accent</text>
+<text x="1106" y="349" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#E95420</text>
+<rect x="60" y="372" width="156" height="36" rx="8" fill="#5E3450" stroke="#ffffff1f" stroke-width="1"/>
+<text x="60" y="427" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">selection</text>
+<text x="216" y="427" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#5E3450</text>
+<rect x="238" y="372" width="156" height="36" rx="8" fill="#CDB8C6" stroke="#ffffff1f" stroke-width="1"/>
+<text x="238" y="427" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">muted</text>
+<text x="394" y="427" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#CDB8C6</text>
+<rect x="416" y="372" width="156" height="36" rx="8" fill="#FCE94F" stroke="#ffffff1f" stroke-width="1"/>
+<text x="416" y="427" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">working</text>
+<text x="572" y="427" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#FCE94F</text>
+<rect x="594" y="372" width="156" height="36" rx="8" fill="#F93632" stroke="#ffffff1f" stroke-width="1"/>
+<text x="594" y="427" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">blocked</text>
+<text x="750" y="427" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#F93632</text>
+<rect x="772" y="372" width="156" height="36" rx="8" fill="#8AE234" stroke="#ffffff1f" stroke-width="1"/>
+<text x="772" y="427" fill="#FFFFFF" font-family="Inter, Cantarell, Ubuntu, sans-serif" font-size="12" font-weight="500" text-anchor="start">done</text>
+<text x="928" y="427" fill="#9B7F90" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="10" text-anchor="end">#8AE234</text>
+<rect x="60" y="464" width="1080" height="48" rx="8" fill="#300A24" stroke="#ffffff1f" stroke-width="1"/>
+<text x="78" y="493" fill="#FFFFFF" font-family="JetBrains Mono, Ubuntu Mono, monospace" font-size="13" text-anchor="start">user@ubuntu:~$ echo $TERM   # Ubuntu 26.04 / Ptyxis palette</text>
+<rect x="922" y="478" width="10" height="20" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+</svg>
